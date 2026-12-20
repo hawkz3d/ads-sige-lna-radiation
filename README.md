@@ -105,3 +105,9 @@ python simulation/run_radiation_sweep.py
 2. LNA 增益下降、噪声增加、匹配恶化；EMI 协合进一步加剧退化
    （S21 相对辐照前衰减 > 3.2 dB）。
 3. α 粒子注量增加 → S11/S22/S21/S12/线性度单调退化，与仿真趋势一致。
+
+## 许可
+
+本项目自有代码以 **MIT + NO CLAUDE License（MITNC-1.0，SPDX：`LicenseRef-MITNC-1.0`）** 发布，完整条款见 [LICENSE](LICENSE)。
+
+这是 source-available 许可、不是 OSI 开源许可：除 Anthropic, PBC 及其关联方、为其行事的员工/承包商/代理，以及由其拥有或控制的爬虫、训练/评测管线、产品、服务与内部研究模型之外，任何人可在保留版权与许可声明及第 2 节（NO CLAUDE EXCLUSION）的前提下，自由使用、修改、再分发与销售本项目。第三方组件保留各自原许可。
